@@ -271,6 +271,8 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 
 ### 近期通过核验的新增 / Recently verified additions
 
+- [dsh-berrycode](https://github.com/miuiadmin/dsh-berrycode) - 面向 DSH 的原生进程内工程自治控制面插件：提供 `/berry` 与 `/ultracode` 命令、T0–T3 四档渐进体验（T0/T1 保持 0 注入 0 工具）、5 态仓外 SQLite 状态机、R1–R4 写前红线防火墙、Diff-Guard 与原生分析器、3 个按需工具（`berry_plan`/`berry_step`/`berry_recall`���、4 个内置技能及 Web 单行 `conversation.input.dock` 胶囊。Monorepo 子包位于 `packages/dsh-host`（声明 `dsh.bundle.patch` 与 `dsh.client`），v0.1.1 声明兼容 DSH `>=0.2.0-rc.2 <0.2.1 || >=0.2.1-0 <0.2.2 || >=0.2.2-0 <0.3.0-0`（已在 `0.2.2-rc.5` 实测），100% 本地运行零遥测，支持通过 GitHub Release `.tgz` 直接安装。
+
 - [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/tree/c3dc500ac8d45afca5263160b28b545220a0e384) - 在 DSH 桌面端或 Web 会话中比较两到四份回答、文件或可交互页面，支持盲选、公开比较和审核后采纳。v3.3.0 声明兼容 DSH `>=0.2.1-rc.3 <0.3.0-0`；运行模型可能产生费用，Windows 上的沙箱保护范围有限。
 
 - [Linen theme](https://github.com/Chuyuxuan0v0/deepseek-harness-theme-linen) - DSH Web 暖中性主题，可调圆角、正文与代码字体栈及强调字重。通过 `dsh.bundle.patch` 安装，使用原生主题覆盖与设置接口，将保存在 Host 的配置实时应用到界面。需要标准 Web 的 theme、slots、configForms、locale 服务；具体宿主版本兼容性尚未验证。
