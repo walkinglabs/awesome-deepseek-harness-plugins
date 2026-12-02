@@ -418,6 +418,7 @@ flowchart LR
 - [dsh-draw](https://github.com/PerryLink/dsh-draw) - Multi-engine text-to-image generation (OpenAI Images and Zhipu CogView presets) with per-session quota tracking, engine failover, credential-safe config, and a result card with regenerate. Declares compatibility with DSH 0.1.6-alpha.2.
 - [dsh-brewreel](https://github.com/Finderchangchang/brewreel/tree/main/integrations/deepseek-harness) - Turns a storyboard JSON into a vertical promo video rendered with Remotion via 7 tools (doctor, setup, catalog, guide, validate, render, verify); installs via the `dsh.bundle` manifest with a cordis.patch.yml (npm `dsh-brewreel`). Declares a peer dependency on `@deepseek-ai/dsh-tools >=0.1.7-rc.2 <0.2.0`.
 - [dsh-plugin-ziztu](https://github.com/0xnirlin/dsh-plugin-ziztu) - Connects Ziztu's hosted MCP server to DSH, registers its 30 tools (planning, scripting, pricing and making micro dramas and anime episodes), and adds a Settings page. The API key uses DSH credentials when available, with an owner-only local settings-file fallback. Installs via the `dsh.bundle` manifest with a cordis.patch.yml; tested on DSH 0.2.1-rc.2. Requires a Ziztu account.
+- [dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) - Styled motion video creation in DeepSeek Harness (`>=0.2.2-rc.3 <0.3.0`) with a director preset, 117+ free styles from [lovideo.ai](https://lovideo.ai), local Chrome/ffmpeg rendering in 16:9/9:16/3:4, offline/cloud TTS and music, style distillation, and MP4/Jianying export.
 
 ## Browser, Computer Use & Remote Execution
 
