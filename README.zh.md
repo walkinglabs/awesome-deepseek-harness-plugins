@@ -421,6 +421,7 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox) - 列出当前会话通过微信桥实际收到的附件，并按需将其中一个采纳到工作区。文档说明默认 `auto` 写入可在宿主文件服务拒绝后回退为 Node 直接写入；若要求宿主文件沙箱约束，应选择 `fs` 通道。声明兼容 DSH 0.2.1-0 至 0.3.0。 / Session attachment inbox; auto writes may fall back to Node after host fs refusal. Use the fs channel to require host fs sandbox enforcement.
 - [dsh-community-bench](https://github.com/PerryLink/dsh-community-bench) - 增加社区基准标签页，读取公开的、按任务条件计算的 registry，展示所有人看到的同一分数；不在本地计算分数。声明兼容 DSH 0.2.1-0 至 0.3.0。 / Community Bench tab backed by the public task-conditioned registry; no local scoring.
 - [dsh-mindmap-live](https://github.com/SSShooter/dsh-mindmap-live) - 为 DSH Web 增加实时双向思维导图，基于 Mind Elixir：Agent 与用户共编同一棵树，改动即时互相同步，支持停靠分屏与全屏两种视图，并支持 PNG 导出和在桌面应用中打开。通过 dsh.bundle 清单安装。 / Adds a live, bidirectional mind map to DSH Web built on Mind Elixir, with docked and fullscreen views, PNG export and open-in-desktop; installs via a dsh.bundle manifest.
+- [dsh-zen-remote](https://github.com/KyoMio/dsh-zen-remote) - DeepSeek Harness 远程访问与端到端加密多机对等组网插件：通过手机 PWA 远程操控和审批会话，支持锁屏 Web Push；多台电脑无需公网 IP 即可组成加密网络共享会话，网关可自建，也可单机主从配对。通过 `dsh.bundle` 插件安装；声明兼容 DSH `>=0.2.1-alpha.2 <0.4.0-0`。 / Remote access and end-to-end encrypted multi-machine peer mesh for DeepSeek Harness: mobile PWA control with lock-screen Web Push, and session sharing across paired computers without a public IP.
 
 ## 贡献
 
