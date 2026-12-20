@@ -276,6 +276,7 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [Linen theme](https://github.com/Chuyuxuan0v0/deepseek-harness-theme-linen) - DSH Web 暖中性主题，可调圆角、正文与代码字体栈及强调字重。通过 `dsh.bundle.patch` 安装，使用原生主题覆盖与设置接口，将保存在 Host 的配置实时应用到界面。需要标准 Web 的 theme、slots、configForms、locale 服务；具体宿主版本兼容性尚未验证。
 
 - [dsh-llm-llamacpp](https://github.com/slaren/dsh-llm-llamacpp) - 通过 `llm.registerAdapter` 将用户配置的 llama.cpp 服务接成 DSH 模型提供方：发现模型与上下文信息、流式返回结果，并在 Web 界面可选显示实时吞吐、slot 与 KV 缓存数据。API Key 从 DSH 凭据或启动环境中读取，仅发送至配置的服务；bundle 不负责启动 `llama-server`。可从 GitHub 或本地检出安装（不发布到 npm）；作者报告在 DSH 0.2.x 上测试。
+- [dsh-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) - 通过 `dsh.bundle.patch`（`cordis.patch.yml`）在 DSH 中注册 BullModel 多模型提供方及模型/价格查询工具，单个 OpenAI 兼容 Key 接入 226+ DeepSeek、GPT、Claude、Gemini 等模型。MIT 协议；可直接从 GitHub 源码安装（`dsh plugin --profile web add github:BullModel/dsh-plugin-bullmodel`），声明兼容 `dsh >=0.2.0 <0.4.0`。
 
 - [dsh-mcp-tools](https://github.com/hxlog/dsh-mcp-tools) - DSH 设置页的 MCP 服务器与工具管理器：添加 streamable-http / stdio 服务器、配置请求头、测试连通性，并逐个开关工具；停用的工具不会注册。通过 `dsh.bundle.patch` 安装（npm `dsh-mcp-tools`），作者报告在 DSH 0.2.1-rc.2 上测试。请求头与环境变量值保存在本地明文状态文件中；当前写入路径未设置限制性文件权限。
 
