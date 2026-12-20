@@ -480,6 +480,9 @@ flowchart LR
 - [dsh-model-picker](https://github.com/chstd/dsh-model-picker) - Replaces the stock composer model control with one panel for provider, model and reasoning effort, plus a search field that matches model names across every provider. Registers the `conversation.input.model` slot from its client bundle and ships a `dsh.bundle` patch; verified against DSH 0.2.2-rc.1.
 - [dsh-audio-reactive](https://github.com/ppy-web/dsh-audio-reactive) - Audio-reactive visual background theme for DSH Web and Desktop powered by audioMotion-analyzer, driven by streaming TTS, dsh-music-panel, voice dictation, microphone, browser audio sharing, or opt-in Windows WASAPI loopback capture (localhost/authenticated-only), with 17 presets, JSON preset import/export, and an idle immersive overlay. Ships a `dsh.bundle` patch and injects `@deepseek-ai/dsh-client-ui-layout` and `@deepseek-ai/dsh-client-ui-settings`; declares compatibility with DSH `>=0.2.1-rc.5 <0.3.0-0` and verified against DSH 0.2.2-rc.5.
 
+- [dsh-client-ui-show-widget](https://github.com/fatedawn/dsh-client-ui-show-widget) - Registers a `show_widget` tool that renders model-written inline HTML/SVG widgets as cards in the message stream; bundled Mermaid and KaTeX, sandboxed iframe, no files or external requests. Declares DSH >=44.0.0.
+- [dsh-client-ui-showcase](https://github.com/fatedawn/dsh-client-ui-showcase) - Upgrades fenced code blocks into rich components: inline SVG/HTML, offline Mermaid and KaTeX, artifact cards, collapsible reasoning/tool blocks, copy buttons and theme polish (`dsh.bundle.patch`, `dsh.engines.dsh >=0.1.2-alpha.1`).
+
 ## Developer Tooling
 
 - [dsh-har-triage](https://github.com/po-et/dsh-har-triage) - Offline HAR diagnostics tool and CLI that produce workspace-local HTML and JSON reports with endpoint aliases, timings, and status signals; reports omit request URLs, headers, query values, and bodies.
@@ -581,6 +584,8 @@ flowchart LR
 - [dsh-web-desktop](https://github.com/ningbonb/dsh-web-desktop) - Electron launcher that reuses an existing DSH Web profile, including its plugins, sessions, and settings; verified with DSH 0.1.1-rc.2.
 - [orbis](https://github.com/icodesign/orbis) - Mobile remote-control client for DeepSeek Harness.
 - [oh-dsh-desktop](https://github.com/hust-open-atom-club/oh-dsh) - Extensible macOS workbench with native PTY, workspace tools, and isolated preview marketplace.
+
+- [agent-session-center](https://github.com/fatedawn/agent-session-center) - Desktop session center for eight coding agents plus DeepSeek Harness: browse, search and resume sessions, per-agent token usage, and Feishu push approval; DSH sessions are one of its nine sources via the official Web surface + runtime bridge.
 
 ## Ecosystem Indexes
 

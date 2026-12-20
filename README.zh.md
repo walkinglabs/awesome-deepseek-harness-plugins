@@ -422,6 +422,10 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [dsh-community-bench](https://github.com/PerryLink/dsh-community-bench) - 增加社区基准标签页，读取公开的、按任务条件计算的 registry，展示所有人看到的同一分数；不在本地计算分数。声明兼容 DSH 0.2.1-0 至 0.3.0。 / Community Bench tab backed by the public task-conditioned registry; no local scoring.
 - [dsh-mindmap-live](https://github.com/SSShooter/dsh-mindmap-live) - 为 DSH Web 增加实时双向思维导图，基于 Mind Elixir：Agent 与用户共编同一棵树，改动即时互相同步，支持停靠分屏与全屏两种视图，并支持 PNG 导出和在桌面应用中打开。通过 dsh.bundle 清单安装。 / Adds a live, bidirectional mind map to DSH Web built on Mind Elixir, with docked and fullscreen views, PNG export and open-in-desktop; installs via a dsh.bundle manifest.
 
+- [dsh-client-ui-show-widget](https://github.com/fatedawn/dsh-client-ui-show-widget) - 注册 `show_widget` 工具：把模型写的内联 HTML/SVG 小组件渲染成消息流里的卡片，内置 Mermaid 与 KaTeX，沙箱 iframe，不落盘不外链；声明兼容 DSH >=44.0.0。
+- [dsh-client-ui-showcase](https://github.com/fatedawn/dsh-client-ui-showcase) - 把代码围栏升级为富组件：内联 SVG/HTML、离线 Mermaid 与 KaTeX、Artifact 卡片、可折叠推理/工具块、复制按钮与主题美化；经 `dsh.bundle.patch` 安装，`dsh.engines.dsh >=0.1.2-alpha.1`。
+- [agent-session-center](https://github.com/fatedawn/agent-session-center) - 面向八个 Coding Agent 加 DeepSeek Harness 的桌面会话中心：浏览、搜索、恢复会话、按 Agent 统计 token 用量、飞书推送审批；DSH 会话是它的九个来源之一（官方 Web 页面 + runtime bridge）。
+
 ## 贡献
 
 请阅读[中文贡献指南](CONTRIBUTING.zh.md)或[English guide](CONTRIBUTING.md)。提交条目时，请提供源码中 DSH 集成的具体证据。
