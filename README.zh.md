@@ -422,6 +422,9 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox) - 列出当前会话通过微信桥实际收到的附件，并按需将其中一个采纳到工作区。文档说明默认 `auto` 写入可在宿主文件服务拒绝后回退为 Node 直接写入；若要求宿主文件沙箱约束，应选择 `fs` 通道。声明兼容 DSH 0.2.1-0 至 0.3.0。 / Session attachment inbox; auto writes may fall back to Node after host fs refusal. Use the fs channel to require host fs sandbox enforcement.
 - [dsh-community-bench](https://github.com/PerryLink/dsh-community-bench) - 增加社区基准标签页，读取公开的、按任务条件计算的 registry，展示所有人看到的同一分数；不在本地计算分数。声明兼容 DSH 0.2.1-0 至 0.3.0。 / Community Bench tab backed by the public task-conditioned registry; no local scoring.
 - [dsh-mindmap-live](https://github.com/SSShooter/dsh-mindmap-live) - 为 DSH Web 增加实时双向思维导图，基于 Mind Elixir：Agent 与用户共编同一棵树，改动即时互相同步，支持停靠分屏与全屏两种视图，并支持 PNG 导出和在桌面应用中打开。通过 dsh.bundle 清单安装。 / Adds a live, bidirectional mind map to DSH Web built on Mind Elixir, with docked and fullscreen views, PNG export and open-in-desktop; installs via a dsh.bundle manifest.
+- [dsh-doc-write-gate](https://github.com/12lai12/dsh-doc-write-gate) - 跨会话长期维护文档的写入闸：按文档声明的格式契约验收工具管道内 write/edit/apply_patch，不合格的结构新增原子拒绝并给出错误码与改法；解绑与放宽只在人侧面板。声明兼容 DSH >=0.3.0-rc.1 <0.5.0-0，npm `dsh-doc-write-gate` 安装。
+- [dsh-bulk-session-delete](https://github.com/12lai12/dsh-bulk-session-delete) - DSH 桌面端（Windows）会话真删除：单删或批量删直接落系统回收站一键还原，子会话级联、运行中会话受保护。声明兼容 DSH >=0.3.0-rc.2（Windows 桌面版），npm `dsh-bulk-session-delete` 安装。
+- [dsh-plugin-doc-work](https://github.com/12lai12/dsh-plugin-doc-work) - doc-work 办公文档技能（Word/PPT/Excel/PDF）的 DSH 一键安装载体：套模板排版、格式转换、批量修改、交付核验，微软 Office 与 WPS 双通道实测。声明兼容 DSH >=0.2.0-rc.1，npm `dsh-plugin-doc-work` 安装。
 
 ## 贡献
 
