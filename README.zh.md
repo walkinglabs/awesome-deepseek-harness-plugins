@@ -382,6 +382,7 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [dsh-permission-rules](https://github.com/PerryLink/dsh-permission-rules) - Claude Code 风格的声明式权限规则：在 tools/pre-execute 瀑布上按顺序匹配工具名称、参数、工作区路径和代理身份的 allow/deny/ask YAML 规则，并具备完整的会话日志审计、dry-run 模式和热重载。声明兼容 DSH 0.1.6-alpha.2。
 - [dsh-plugin-doctor](https://github.com/PerryLink/dsh-plugin-doctor) - 面向 DSH 插件的零依赖静态与沙箱冒烟检测器：包结构门禁、Cordis 契约扫描、无密钥无头冒烟，以及生态列表检查。声明兼容 DSH 0.1.6-alpha.2。
 - [dsh-plugin-kit](https://github.com/PerryLink/dsh-plugin-kit) - 用于编写 DeepSeek Harness 插件的共享工具包，以 @perrylink/dsh-plugin-kit 发布：可插拔的提供方注册表接缝、失败即拒绝的审批与会话事件门禁、共享的 sanitize/pricing/judge 模块，以及新插件骨架。声明兼容 DSH 0.1.6-alpha.2。
+- [dsh-plugin-trace](https://github.com/Darvinini-Xray/dsh-plugin-trace) - 在插件页添加诊断标签，可在本机查看插件开关记录并对比两次启动日志。兼容 DSH 0.3.0-rc.4。
 - [dsh-plugin-upgrade](https://github.com/PerryLink/dsh-plugin-upgrade) - DeepSeek Harness 的插件作者升级技能：单个包携带走廊索引，能检测调用方所处的对等版本区间并路由到与之匹配的封闭走廊卡片（0.1.3-alpha.1 -> 0.1.5-rc.1 为 A+B 段，0.1.5-rc.2 -> 0.1.6-alpha.2 为 C 段），另附以 bundle 技能和 npx CLI 形式分发的零依赖接缝扫描器。声明兼容 DSH 0.1.6-alpha.2。
 - [dsh-research-report](https://github.com/PerryLink/dsh-research-report) - DeepSeek Harness 的可验证研究报告引擎，具备内容寻址的证据账本、版本化的密封报告（每条论断都带有验证结论，并由清单哈希封存目录），以及复用 ctx.web 和 ctx.jobs 接缝的检索编排。声明兼容 DSH 0.1.6-alpha.2。
 - [dsh-score](https://github.com/PerryLink/dsh-score) - 面向 DeepSeek Harness 插件的多维度质量评分，基于真实 CLI 证据，从安装成功率、维护活跃度、文档完整度、安全扫描和协议合规性等方面对仓库或 npm 包打分，并生成 JSON 或 Markdown 排行榜报告。声明兼容 DSH 0.1.6-alpha.2。
