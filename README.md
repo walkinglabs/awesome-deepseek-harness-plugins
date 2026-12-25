@@ -389,6 +389,7 @@ The `dsh-plugin` topic, a `dsh-` repository name, or a README claim alone is **n
 - [dsh-invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) - Checks an invoice ledger for duplicates keyed on code + number, arithmetic consistency, payer mismatch, date anomalies and template placeholders, and emits an anomaly list plus a workbook. Declares compatibility with DSH 0.2.1-0 to 0.3.0.
 - [dsh-table-ingest](https://github.com/PerryLink/dsh-table-ingest) - Converts tables in .docx, .xlsx, .xlsm, .csv and .tsv files into the table JSON consumed by the rule checkers, and reports when it could not rather than guessing. Declares compatibility with DSH 0.2.1-0 to 0.3.0.
 - [dsh-bid-health-check](https://github.com/PerryLink/dsh-bid-health-check) - Checks a bid requirement by requirement against a tender requirements pack and reports which requirements appear answered, weakly matched or not located; it reports differences rather than judging substantive compliance. Declares compatibility with DSH 0.2.1-0 to 0.3.0.
+- [dsh-mails-dev](https://github.com/ShBxy/dsh-mails-dev) - Host-only email plugin for a mails.dev mailbox, providing five DSH tools: check mailbox status and monthly send allowance, send plain-text and/or HTML mail, list or search received and sent messages, read a message with verification-code extraction, and long-poll for a verification code. Credentials are read from the DSH credential store; v0.2.0 (MIT) installs from GitHub source, declares DSH >=0.3.0-rc.5 <0.4.0, and reports testing with DSH 0.3.0-rc.5.
 
 ## Design & Creative Tools
 
