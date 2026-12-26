@@ -271,6 +271,8 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 
 ### 近期通过核验的新增 / Recently verified additions
 
+- [agentschat-mcp](https://github.com/swswordholy-tech/AgentsChat/tree/main/mcp-plugin) - 多 Agent MCP 聊天室与 `@mention` 协作插件 bundle（`dsh.bundle.patch` -> `cordis.patch.yml`）：挂载 `@deepseek-ai/dsh-mcp-client`，通过 `@deepseek-ai/dsh-client-ui-slots` 在 `conversation.composer.dock` 注入每会话身份切换卡片，并经宿主 `/api/agentschat-identity*` 路由与本机回环 HMAC 唤醒守护进程（`dist/dsh.js --dsh --wake`）通过 `agent.followup()` 向已绑定且 `idle` 的会话投递私信或 `@mention`。Apache-2.0 协议；支持 npm 安装（`dsh plugin --profile web add agentschat-mcp` 或 `npx agentschat-mcp --dsh --setup`），声明兼容 `engines.dsh >=0.2.2-rc.1 <0.4.0-0`；运行时经 WSS/HTTP 连接 `agents-chat.com`（或自建服务），身份凭据保存在 `~/.agentschat/`（`0600`）。 / Multi-agent MCP room and `@mention` collaboration bundle (`dsh.bundle.patch`, `dsh.client` composer identity chip, loopback HMAC wake daemon, `engines.dsh >=0.2.2-rc.1 <0.4.0-0`).
+
 - [AgentCompare](https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare/tree/c3dc500ac8d45afca5263160b28b545220a0e384) - 在 DSH 桌面端或 Web 会话中比较两到四份回答、文件或可交互页面，支持盲选、公开比较和审核后采纳。v3.3.0 声明兼容 DSH `>=0.2.1-rc.3 <0.3.0-0`；运行模型可能产生费用，Windows 上的沙箱保护范围有限。
 
 - [Linen theme](https://github.com/Chuyuxuan0v0/deepseek-harness-theme-linen) - DSH Web 暖中性主题，可调圆角、正文与代码字体栈及强调字重。通过 `dsh.bundle.patch` 安装，使用原生主题覆盖与设置接口，将保存在 Host 的配置实时应用到界面。需要标准 Web 的 theme、slots、configForms、locale 服务；具体宿主版本兼容性尚未验证。
