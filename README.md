@@ -425,6 +425,7 @@ flowchart LR
 ## Browser, Computer Use & Remote Execution
 
 - [dsh-codex-computer-use](https://github.com/Han-1413141/dsh-codex-computer-use) - Let a DSH model inspect and operate Windows applications through an installed Codex Computer Use runtime, with per-session app approval. Compatible with DSH 0.2.0-rc.2.
+- [dsh-plugin-wsl-env](https://github.com/Big-Dao/dsh-plugin-wsl-env) - Runs Windows DSH desktop sessions inside a WSL 2 distro: the model gets a POSIX login shell instead of PowerShell/cmd, files are read directly from the distro's ext4, and GUI terminals open inside the distro; restricted commands run in bubblewrap plus a systemd user scope and fail closed when bubblewrap is missing. Also provides a sidebar policy panel, denyReads path hiding, a `/wsl-doctor` diagnostic command, and per-session environment selection. Installs via the `dsh.bundle` manifest (npm `dsh-plugin-wsl-env`); declares `engines.dsh >=0.4.0-rc.1`.
 - [dsh-wsl-native](https://github.com/Han-1413141/dsh-wsl-native) - Use Windows and native Linux DSH sessions in one Windows window, with WSL environment switching and bidirectional system tools. Compatible with DSH 0.2.0-rc.2.
 - [Tabbit Browser for DSH](https://github.com/Tabbit-Browser/dsh-tabbit) - Browser-automation skill with an explicit tool that can download the region-appropriate Tabbit Browser installer when the supported browser is absent or outdated.
 - [ego-browser](https://github.com/Fisfzy/dsh-ego-browser) - Chromium agent browser with semantic snapshots, controls, screenshots, CDP, and isolated workspaces.
