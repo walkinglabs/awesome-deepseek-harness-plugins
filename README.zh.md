@@ -423,6 +423,7 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [dsh-phone-inbox](https://github.com/PerryLink/dsh-phone-inbox) - 列出当前会话通过微信桥实际收到的附件，并按需将其中一个采纳到工作区。文档说明默认 `auto` 写入可在宿主文件服务拒绝后回退为 Node 直接写入；若要求宿主文件沙箱约束，应选择 `fs` 通道。声明兼容 DSH 0.2.1-0 至 0.3.0。 / Session attachment inbox; auto writes may fall back to Node after host fs refusal. Use the fs channel to require host fs sandbox enforcement.
 - [dsh-community-bench](https://github.com/PerryLink/dsh-community-bench) - 增加社区基准标签页，读取公开的、按任务条件计算的 registry，展示所有人看到的同一分数；不在本地计算分数。声明兼容 DSH 0.2.1-0 至 0.3.0。 / Community Bench tab backed by the public task-conditioned registry; no local scoring.
 - [dsh-mindmap-live](https://github.com/SSShooter/dsh-mindmap-live) - 为 DSH Web 增加实时双向思维导图，基于 Mind Elixir：Agent 与用户共编同一棵树，改动即时互相同步，支持停靠分屏与全屏两种视图，并支持 PNG 导出和在桌面应用中打开。通过 dsh.bundle 清单安装。 / Adds a live, bidirectional mind map to DSH Web built on Mind Elixir, with docked and fullscreen views, PNG export and open-in-desktop; installs via a dsh.bundle manifest.
+- [dsh-undohaven](https://github.com/Antipas/undohaven/tree/main/packages/plugin) - 非官方第三方备份插件：在启动、定时及插件卸载时为 dsh 家目录生成 AES-256-GCM 加密快照，并在版本变化时固定升级前快照，用于回滚、救援（含 dsh 0.3.0 升级前）与跨机迁移；设置页显示状态和恢复命令，恢复在 dsh 退出后由 CLI 执行。声明 `dsh.bundle.patch`（`./cordis.patch.yml`）、`dsh.client` 与 `engines.dsh >=0.2.1-rc.5 <0.4.0`（v0.1.20，MIT）；安装：`dsh plugin --profile web add dsh-undohaven`。
 
 ## 贡献
 
