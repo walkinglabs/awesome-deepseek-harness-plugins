@@ -438,6 +438,8 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [dsh-evokit](https://github.com/edsml-jz2321/dsh-evokit) - 用配对实验和留出样本比较提示词、技能、代码及配置的改动，结合成本和延迟决定是否采用。通过 DSH 的 MCP 客户端和文件系统技能插件接入 Python 引擎。声明兼容 DSH `>=0.2.2-rc.1`，已在 Windows 验证。场景命令使用宿主权限，应仅运行可信项目。
 - [Biz AI](https://github.com/ITC-cloud-soft/biz-ai) - 将业务系统接入 DSH，在员工会话中发送通知和审批卡片，并起草由人审核的提案。作者报告已在 DSH 0.2.2-rc.1 上测试。
 
+- [secure-ec-harness](https://github.com/okamoto53515606/secure-ec-harness) - 基于 AWS（CDK、Lambda、Aurora DSQL）与 Stripe Checkout 的游客结账店铺模板，通过内置技能完成初始设置、店面、商品与库存、订单与退货、发货、营销与故障处理，没有管理后台。声明 `dsh.bundle.patch` 与 `engines.dsh` `>=0.3.0-rc.5 <0.4.0`，并在 dsh 0.3.0-rc.5 上验证；MIT 许可。
+
 ## 贡献
 
 请阅读[中文贡献指南](CONTRIBUTING.zh.md)或[English guide](CONTRIBUTING.md)。提交条目时，请提供源码中 DSH 集成的具体证据。
