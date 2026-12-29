@@ -404,6 +404,7 @@ The `dsh-plugin` topic, a `dsh-` repository name, or a README claim alone is **n
 - [dsh-invoice-ledger](https://github.com/PerryLink/dsh-invoice-ledger) - Checks an invoice ledger for duplicates keyed on code + number, arithmetic consistency, payer mismatch, date anomalies and template placeholders, and emits an anomaly list plus a workbook. Declares compatibility with DSH 0.2.1-0 to 0.3.0.
 - [dsh-table-ingest](https://github.com/PerryLink/dsh-table-ingest) - Converts tables in .docx, .xlsx, .xlsm, .csv and .tsv files into the table JSON consumed by the rule checkers, and reports when it could not rather than guessing. Declares compatibility with DSH 0.2.1-0 to 0.3.0.
 - [dsh-bid-health-check](https://github.com/PerryLink/dsh-bid-health-check) - Checks a bid requirement by requirement against a tender requirements pack and reports which requirements appear answered, weakly matched or not located; it reports differences rather than judging substantive compliance. Declares compatibility with DSH 0.2.1-0 to 0.3.0.
+- [bank-recon-workpaper](https://github.com/stulin/bank-recon-workpaper) - Local-first DSH plugin (v0.1.2) that matches bank-statement and general-ledger CSVs one-to-one by exact signed amount and an inclusive date window, then writes a human-review XLSX workpaper and JSON snapshot. Requires DSH ^0.4.0-rc.1; tested on 0.4.0-rc.1. Enforces the active DSH session filesystem policy and never overwrites existing files. No network or model calls, automatic postings, approvals, or bank/ERP write-back; MIT.
 
 ## Design & Creative Tools
 
