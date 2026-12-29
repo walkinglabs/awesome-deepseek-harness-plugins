@@ -446,6 +446,7 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [Pixel Mascots](https://github.com/DumiFlex/pixel-mascots/tree/main/plugin) - 消息框上的像素动画吉祥物，会随对话状态变化，也支持用户自制的吉祥物。声明兼容 DSH `>=0.2.2-rc.3`。 / Animated pixel-art mascots on the message box that follow the state of your chats.
 
 - [secure-ec-harness](https://github.com/okamoto53515606/secure-ec-harness) - 基于 AWS（CDK、Lambda、Aurora DSQL）与 Stripe Checkout 的游客结账店铺模板，通过内置技能完成初始设置、店面、商品与库存、订单与退货、发货、营销与故障处理，没有管理后台。声明 `dsh.bundle.patch` 与 `engines.dsh` `>=0.3.0-rc.5 <0.4.0`，并在 dsh 0.3.0-rc.5 上验证；MIT 许可。
+- [bank-recon-workpaper](https://github.com/stulin/bank-recon-workpaper) - 本地优先的 DSH 插件（v0.1.2）：按精确的带符号金额和含端点的日期窗口，对银行流水与总账 CSV 做一对一匹配，生成供人工复核的 XLSX 底稿与 JSON 快照。兼容 DSH ^0.4.0-rc.1，已在 0.4.0-rc.1 验证；遵守当前 DSH 会话文件系统策略，已有文件永不覆盖；不联网、不调用模型、不自动调账、不审批、不回写银行或 ERP；MIT。 / Local-first DSH plugin (v0.1.2) that matches bank-statement and general-ledger CSVs one-to-one by exact signed amount and an inclusive date window, then writes a human-review XLSX workpaper and JSON snapshot. Requires DSH ^0.4.0-rc.1; tested on 0.4.0-rc.1; enforces the active DSH session filesystem policy and never overwrites existing files; no network or model calls, automatic postings, approvals, or bank/ERP write-back; MIT.
 
 ## 贡献
 
