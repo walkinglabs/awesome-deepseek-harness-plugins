@@ -445,6 +445,8 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [dsh-hwmon](https://github.com/DumiFlex/dsh-hwmon) - 在 DSH Web 中实时显示 GPU、CPU 与内存负载，支持 NVIDIA、AMD 和 Intel 显卡。声明兼容 DSH `>=0.2.0`。 / Live GPU, CPU and memory load in DSH Web.
 - [Pixel Mascots](https://github.com/DumiFlex/pixel-mascots/tree/main/plugin) - 消息框上的像素动画吉祥物，会随对话状态变化，也支持用户自制的吉祥物。声明兼容 DSH `>=0.2.2-rc.3`。 / Animated pixel-art mascots on the message box that follow the state of your chats.
 
+- [secure-ec-harness](https://github.com/okamoto53515606/secure-ec-harness) - 基于 AWS（CDK、Lambda、Aurora DSQL）与 Stripe Checkout 的游客结账店铺模板，通过内置技能完成初始设置、店面、商品与库存、订单与退货、发货、营销与故障处理，没有管理后台。声明 `dsh.bundle.patch` 与 `engines.dsh` `>=0.3.0-rc.5 <0.4.0`，并在 dsh 0.3.0-rc.5 上验证；MIT 许可。
+
 ## 贡献
 
 请阅读[中文贡献指南](CONTRIBUTING.zh.md)或[English guide](CONTRIBUTING.md)。提交条目时，请提供源码中 DSH 集成的具体证据。
