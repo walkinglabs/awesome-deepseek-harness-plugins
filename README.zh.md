@@ -446,6 +446,12 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [Pixel Mascots](https://github.com/DumiFlex/pixel-mascots/tree/main/plugin) - 消息框上的像素动画吉祥物，会随对话状态变化，也支持用户自制的吉祥物。声明兼容 DSH `>=0.2.2-rc.3`。 / Animated pixel-art mascots on the message box that follow the state of your chats.
 
 - [secure-ec-harness](https://github.com/okamoto53515606/secure-ec-harness) - 基于 AWS（CDK、Lambda、Aurora DSQL）与 Stripe Checkout 的游客结账店铺模板，通过内置技能完成初始设置、店面、商品与库存、订单与退货、发货、营销与故障处理，没有管理后台。声明 `dsh.bundle.patch` 与 `engines.dsh` `>=0.3.0-rc.5 <0.4.0`，并在 dsh 0.3.0-rc.5 上验证；MIT 许可。
+- [ai-context-doctor](https://github.com/WJDdidi-1/ai-context-doctor) - 为仓库或历史会话实际读取的内容打分，在上下文窗口被灌满前预警，并写出 `.aiignore` 规则挡住最占空间的内容；侧栏面板跟随当前会话，显示一个当前分数。声明 `engines.dsh >=0.2.3-alpha.1`。 / Grades what a repository or a past session actually read, warns before it floods the context window, and writes the `.aiignore` rules that stop the worst of it; the sidebar panel follows the current conversation and shows one current score. Declares `engines.dsh >=0.2.3-alpha.1`.
+
+- [dsh-plugin-example](https://github.com/WJDdidi-1/dsh-plugin-example) - 约 70 行、可供复制的插件示例：一个侧栏标签页、一个宿主端、一份 bundle 清单和能通过的前置检查。声明 `engines.dsh >=0.2.0`。 / A ~70-line plugin to copy from: one sidebar tab, a host half, a bundle manifest and a passing preflight. Declares `engines.dsh >=0.2.0`.
+
+- [dsh-plugin-toolkit](https://github.com/WJDdidi-1/dsh-plugin-toolkit) - 面向插件作者的前置检查：按 npm 的方式打包插件、安装 tarball、导入加载器实际挂载的根导出并挂载面板，让漏写 `client.js` 的 `files` 列表或宿主会丢弃的 bundle 在发布前就失败；另含 `init`、`dev` 与 `release`。声明 `engines.dsh >=0.2.0`。 / Preflight for plugin authors: packs the plugin the way npm would, installs the tarball, imports the root export the loader mounts and mounts the panel, so a `files` list that forgets `client.js` or a bundle the host would drop fails before release; also `init`, `dev` and `release`. Declares `engines.dsh >=0.2.0`.
+
 
 ## 贡献
 
