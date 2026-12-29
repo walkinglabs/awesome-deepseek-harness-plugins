@@ -114,6 +114,7 @@ flowchart LR
   Agent --> Output["更新后的设计、代码或产物"]
 ```
 
+- [dsh-comfy-chat](https://github.com/DumiFlex/dsh-comfy-chat) - 通过本地 ComfyUI 在对话中生成、放大和编辑图片。早期版本。声明兼容 DSH `>=0.2.2-rc.5 <0.5.0-0`。 / Generates, upscales and edits images in the chat with a local ComfyUI.
 - [dsh-design-board](https://github.com/Antares422/dsh-design-board/tree/e3f466759377b3c515b4badf034aaff29937065b) - 右侧栏交互式设计画布，支持多份 HTML 原型并排对比、点选/框选 DOM 元素与批注回传、深浅主题切换、PNG/PDF/HTML 导出及 165 套内置设计体系预设，兼容 DSH `>=0.2.0-0 <0.3.0`。请使用所链接的源码，其中包含 npm 0.2.2 尚未加入的路由鉴权修复。 / Right-sidebar interactive design canvas with side-by-side HTML prototypes, visual DOM element picking/annotations, and 165 built-in design system presets (DSH `>=0.2.0-0 <0.3.0`).
 - [dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) - 多帧预览、交互式画布与受管理编辑器工作台。 / Multi-frame previews, an interactive canvas, and managed editor workbenches.
 - [dsh-genui](https://github.com/omdsh-dev/dsh-genui) - 在回复中渲染交互组件、图表、表单、Mermaid 与 3D 场景，并回传操作事件。 / Inline generated UI with an action loop.
@@ -440,6 +441,9 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [task-passport](https://github.com/dongsheng123132/task-passport) - 通过带版本号的任务记录保存进度，支持打包为离线 TaskPack 并在另一台机器上导入。默认使用 U-King，也可用 `storeDirectory` 指定本地目录。作者报告在 DSH 0.2.1-rc.5 上完成验证。
 - [dsh-evokit](https://github.com/edsml-jz2321/dsh-evokit) - 用配对实验和留出样本比较提示词、技能、代码及配置的改动，结合成本和延迟决定是否采用。通过 DSH 的 MCP 客户端和文件系统技能插件接入 Python 引擎。声明兼容 DSH `>=0.2.2-rc.1`，已在 Windows 验证。场景命令使用宿主权限，应仅运行可信项目。
 - [Biz AI](https://github.com/ITC-cloud-soft/biz-ai) - 将业务系统接入 DSH，在员工会话中发送通知和审批卡片，并起草由人审核的提案。作者报告已在 DSH 0.2.2-rc.1 上测试。
+- [dsh-clean-paste](https://github.com/DumiFlex/dsh-clean-paste) - 把大段粘贴内容存为工作区文件，给模型一段简短说明并限制读取量。声明兼容 DSH `>=0.2.2-rc.5 <0.5.0-0`。 / Turns large pastes into workspace files with a short description for the model and limited reads.
+- [dsh-hwmon](https://github.com/DumiFlex/dsh-hwmon) - 在 DSH Web 中实时显示 GPU、CPU 与内存负载，支持 NVIDIA、AMD 和 Intel 显卡。声明兼容 DSH `>=0.2.0`。 / Live GPU, CPU and memory load in DSH Web.
+- [Pixel Mascots](https://github.com/DumiFlex/pixel-mascots/tree/main/plugin) - 消息框上的像素动画吉祥物，会随对话状态变化，也支持用户自制的吉祥物。声明兼容 DSH `>=0.2.2-rc.3`。 / Animated pixel-art mascots on the message box that follow the state of your chats.
 
 ## 贡献
 

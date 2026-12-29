@@ -302,6 +302,7 @@ The `dsh-plugin` topic, a `dsh-` repository name, or a README claim alone is **n
 
 - [task-passport](https://github.com/dongsheng123132/task-passport) - Keeps versioned task state in U-King or a configured local directory and transfers tasks offline as TaskPack files. Machine-specific facts are marked unverified on transfer. Ships a CLI and a DSH bundle. The author reports testing on DSH 0.2.1-rc.5.
 - [Busabase](https://github.com/busabase/busabase-dsh-plugin) - Searchable knowledge and structured records with human-reviewed proposed writes, MCP tools, and Web UI cards; `@busabase/dsh-plugin` 0.1.6 declares DSH 0.1.1-rc.2 peer dependencies.
+- [dsh-clean-paste](https://github.com/DumiFlex/dsh-clean-paste) - Turns large pastes into workspace files with a short description for the model and limited reads. Declares DSH `>=0.2.2-rc.5 <0.5.0-0`.
 - [dsh-context-proxy](https://github.com/EvilIrving/dsh-context-proxy) - On-demand `context_query`, `context_slice`, and `context_grep` tools over persisted session history, using the official session-query and subprocess seams.
 - [co-engram](https://github.com/Co-Engram/Co-Engram) - Self-evolving team memory as plain Markdown in git: 38 bare-name memory tools on `ctx.tools` plus a `memory:co-engram` prompt section re-evaluated at every assembly; ships a `dsh.bundle` manifest so `dsh plugin add @co-engram/dsh` activates with zero manual config; process-lock coexistence with its Claude Code (MCP) and OpenClaw hosts; verified against DSH 0.1.0-rc.6.
 - [dsh-compaction-instant](https://github.com/KitDoesIt/dsh-compaction-instant) - Offline, deterministic replacement for DSH's basic compaction seam, with recall tools for the append-only session log (repository archived; kept for reference).
@@ -326,6 +327,7 @@ The `dsh-plugin` topic, a `dsh-` repository name, or a README claim alone is **n
 - [dsh-trace](https://github.com/vibeinging/dsh-trace) - Export DSH turns, model steps, and tool calls to yiTrace over HTTP.
 - [dsh-sentinel](https://github.com/fuhefei/dsh-sentinel) - Durable file, command, HTTP, process, and webhook watches that wake an agent.
 - [dsh-explain](https://github.com/yuezengwu/dsh-explain) - Local-first learning mode with global learning threads and explainable context.
+- [dsh-hwmon](https://github.com/DumiFlex/dsh-hwmon) - Live GPU, CPU and memory load for NVIDIA, AMD and Intel GPUs in DSH Web. Declares DSH `>=0.2.0`.
 - [dsh-telemetry-redactor](https://github.com/030611/dsh-telemetry-redactor) - Redacts supported secret patterns from the exported `session-telemetry/record` copy without changing the canonical session log; audited against DSH commit `47f943859bef60e4160492346772ded9b24f765a` and tested with `dsh-session-telemetry` rc.6.
 - [dsh-verification-receipt](https://github.com/030611/dsh-verification-receipt) - Writes local JSONL summaries of per-turn tool outcomes and heuristic verification signals without storing prompts, tool arguments, or result text; audited against DSH commit `47f943859bef60e4160492346772ded9b24f765a` and tested with `dsh-session` rc.6.
 - [ds-bot-token-usage](https://github.com/cyhano/ds-bot-token-usage) - Token usage dashboard for DSH Web: rebuilds an hourly token ledger from Session logs and live auxiliary model calls into `$DSH_HOME/token-usage/usage.sqlite`, with today-hourly, 7-day, 30-day, 12-week, 12-month and custom ranges, model-stacked trends, cache hit rate, output tokens, call counts, model ranking, model/session drilldowns and a yearly activity heatmap; zh/en UI, declares `dsh.bundle.patch` (`cordis.patch.yml`), `engines.dsh` `^0.3.0-rc.4 || ^0.4.0-rc.1`, npm `ds-bot-token-usage`, tested on DSH 0.4.0-rc.1.
@@ -418,6 +420,7 @@ flowchart LR
   Agent --> Output["Updated design, code, or artifact"]
 ```
 
+- [dsh-comfy-chat](https://github.com/DumiFlex/dsh-comfy-chat) - Generates, upscales and edits images in the chat with a local ComfyUI. Early version. Declares DSH `>=0.2.2-rc.5 <0.5.0-0`.
 - [dsh-design-board](https://github.com/Antares422/dsh-design-board/tree/e3f466759377b3c515b4badf034aaff29937065b) - Right-sidebar interactive design canvas for side-by-side HTML prototype comparison, visual DOM element picking and canvas annotations fed back to the agent, light/dark toggle, PNG/PDF/HTML export, and 165 built-in design system presets. Installs via `dsh.bundle` with `cordis.patch.yml`; declares compatibility with DSH `>=0.2.0-0 <0.3.0` (tested on `0.2.2-rc.5`). Use the linked source for the route authorization fix missing from npm 0.2.2.
 - [dsh-figma-to-lottie](https://github.com/zimai233/dsh-figma-to-lottie) - Compile SVG paths and keyframe data into self-contained Lottie JSON animation files.
 - [dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) - OpenPencil integration with multi-frame previews, an interactive canvas, and managed editor workbenches.
@@ -586,6 +589,7 @@ flowchart LR
 - [dsh-ambient](https://github.com/weibaohui/dsh-ambient) - White noise player: lays a layer of background sound (rain, streams, campfire, café…) while AI codes, helping you enter flow, stay focused and think efficiently, so you write code fast and well. Supports multiple playback modes (sequential / shuffle / single-loop / intermittent) and AI automatic background music download. Installs via the `dsh.bundle` manifest (npm `@weibaohui/dsh-ambient`).
 
 - [dsh-gaokao](https://github.com/weibaohui/dsh-gaokao) - Gaokao countdown blackboard: desktop blackboard widget counting down days to the gaokao (double-click to collapse into a slim bar), with random knowledge-card quizzes while the agent works; open Markdown knowledge-card framework, drop .md files under subject/category folders to auto-load. Installs via the `dsh.bundle` manifest (npm `@weibaohui/dsh-gaokao`).
+- [Pixel Mascots](https://github.com/DumiFlex/pixel-mascots/tree/main/plugin) - Animated pixel-art mascots on the message box that follow the state of your chats; accepts mascots made by users. Declares DSH `>=0.2.2-rc.3`.
 ## Games & Play
 
 - [dsh-minigames](https://github.com/lhh010/dsh-minigames) - An offline DSH Web side panel with 18 mini-games, including Dino, Tetris, Tanks, Gomoku, and Minesweeper.
