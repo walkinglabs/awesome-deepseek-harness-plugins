@@ -435,6 +435,7 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [ds-bot-token-usage](https://github.com/cyhano/ds-bot-token-usage) - DeepSeek Harness Web 的 Token 用量面板：从 Session 日志并叠加实时辅助模型调用重建小时 Token 账本并保存到本地 SQLite，提供今天按小时、7 天、30 天、12 周、12 个月与自定义范围、按模型堆叠走势、缓存命中率、输出 Token、调用次数、模型排行及模型/会话下钻（含占比环图、Token 类型拆分、用途列表与年度活跃热力图）；简体中文和英文界面，声明 `dsh.bundle.patch`（`cordis.patch.yml`）与 `engines.dsh` `^0.3.0-rc.4 || ^0.4.0-rc.1`，npm `ds-bot-token-usage`，已在 DSH 0.4.0-rc.1 测试。 / Token usage dashboard for DSH Web: rebuilds an hourly token ledger from Session logs and live auxiliary model calls into local SQLite, with today-hourly, 7-day, 30-day, 12-week, 12-month and custom ranges, model-stacked trends, cache hit rate, output tokens, call counts, model ranking, and model/session drilldowns (share ring, token-kind split, usage purpose, yearly activity heatmap); zh/en UI, declares `dsh.bundle.patch` (`cordis.patch.yml`) and `engines.dsh` `^0.3.0-rc.4 || ^0.4.0-rc.1`, npm `ds-bot-token-usage`, tested on DSH 0.4.0-rc.1.
 - [task-passport](https://github.com/dongsheng123132/task-passport) - 通过带版本号的任务记录保存进度，支持打包为离线 TaskPack 并在另一台机器上导入。默认使用 U-King，也可用 `storeDirectory` 指定本地目录。作者报告在 DSH 0.2.1-rc.5 上完成验证。
 - [dsh-evokit](https://github.com/edsml-jz2321/dsh-evokit) - 用配对实验和留出样本比较提示词、技能、代码及配置的改动，结合成本和延迟决定是否采用。通过 DSH 的 MCP 客户端和文件系统技能插件接入 Python 引擎。声明兼容 DSH `>=0.2.2-rc.1`，已在 Windows 验证。场景命令使用宿主权限，应仅运行可信项目。
+- [Biz AI](https://github.com/ITC-cloud-soft/biz-ai) - 将业务系统接入 DSH，在员工会话中发送通知和审批卡片，并起草由人审核的提案。作者报告已在 DSH 0.2.2-rc.1 上测试。
 
 ## 贡献
 
