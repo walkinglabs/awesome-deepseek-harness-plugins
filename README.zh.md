@@ -446,6 +446,9 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [Pixel Mascots](https://github.com/DumiFlex/pixel-mascots/tree/main/plugin) - 消息框上的像素动画吉祥物，会随对话状态变化，也支持用户自制的吉祥物。声明兼容 DSH `>=0.2.2-rc.3`。 / Animated pixel-art mascots on the message box that follow the state of your chats.
 
 - [secure-ec-harness](https://github.com/okamoto53515606/secure-ec-harness) - 基于 AWS（CDK、Lambda、Aurora DSQL）与 Stripe Checkout 的游客结账店铺模板，通过内置技能完成初始设置、店面、商品与库存、订单与退货、发货、营销与故障处理，没有管理后台。声明 `dsh.bundle.patch` 与 `engines.dsh` `>=0.3.0-rc.5 <0.4.0`，并在 dsh 0.3.0-rc.5 上验证；MIT 许可。
+- [dsh-doc-write-gate](https://github.com/12lai12/dsh-doc-write-gate) - 跨会话长期维护文档的写入闸：按文档声明的格式契约验收工具管道内 write/edit/apply_patch，不合格的结构新增原子拒绝并给出错误码与改法；解绑与放宽只在人侧面板。声明兼容 DSH >=0.3.0-rc.1 <0.5.0-0，npm `dsh-doc-write-gate` 安装。
+- [dsh-bulk-session-delete](https://github.com/12lai12/dsh-bulk-session-delete) - DSH 桌面端（Windows）会话真删除：单删或批量删直接落系统回收站一键还原，子会话级联、运行中会话受保护。声明兼容 DSH >=0.3.0-rc.2（Windows 桌面版），npm `dsh-bulk-session-delete` 安装。
+- [dsh-plugin-doc-work](https://github.com/12lai12/dsh-plugin-doc-work) - doc-work 办公文档技能（Word/PPT/Excel/PDF）的 DSH 一键安装载体：套模板排版、格式转换、批量修改、交付核验，微软 Office 与 WPS 双通道实测。声明兼容 DSH >=0.2.0-rc.1，npm `dsh-plugin-doc-work` 安装。
 
 ## 贡献
 
