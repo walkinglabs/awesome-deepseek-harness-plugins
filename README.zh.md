@@ -447,7 +447,7 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 
 - [secure-ec-harness](https://github.com/okamoto53515606/secure-ec-harness) - 基于 AWS（CDK、Lambda、Aurora DSQL）与 Stripe Checkout 的游客结账店铺模板，通过内置技能完成初始设置、店面、商品与库存、订单与退货、发货、营销与故障处理，没有管理后台。声明 `dsh.bundle.patch` 与 `engines.dsh` `>=0.3.0-rc.5 <0.4.0`，并在 dsh 0.3.0-rc.5 上验证；MIT 许可。
 
-- [dsh-zen-remote v3.1.1](https://github.com/KyoMio/dsh-zen-remote/tree/v3.1.1) - DeepSeek Harness 远程访问与端到端加密多机对等组网插件：通过手机 PWA 远程操控和审批会话，支持锁屏 Web Push；多台电脑无需公网 IP 即可组成加密网络共享会话，网关可自建，也可单机主从配对。通过 `dsh.bundle` 插件安装；声明兼容 DSH `>=0.2.1-alpha.2 <0.4.0-0`。 / Remote access and end-to-end encrypted multi-machine peer mesh for DeepSeek Harness: mobile PWA control with lock-screen Web Push, and session sharing across paired computers without a public IP.
+- [dsh-zen-remote v3.1.11](https://github.com/KyoMio/dsh-zen-remote/tree/v3.1.11) - DeepSeek Harness 远程访问与端到端加密多机对等组网插件：通过手机 PWA 远程操控和审批会话，支持锁屏 Web Push；多台电脑无需公网 IP 即可组成加密网络共享会话，网关可自建，也可单机主从配对。通过 `dsh.bundle` 插件安装；声明兼容 DSH `>=0.2.1-alpha.2 <0.5.0-0`。 / Remote access and end-to-end encrypted multi-machine peer mesh for DeepSeek Harness: mobile PWA control with lock-screen Web Push, and session sharing across paired computers without a public IP.
 
 ## 贡献
 
