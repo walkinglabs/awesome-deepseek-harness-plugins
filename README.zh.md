@@ -319,6 +319,7 @@ DSH 提供了以层级委派为主的表面与 workflow 组件；子 Agent 接�
 - [DeepSeek Harness Brain](https://github.com/AgriciDaniel/deepseek-harness-brain) - 带来源引用的学习与开发资源，含白话指南、Obsidian 知识库、辅助 Skill 与可移植性指引；基于固定 DSH 上游提交审阅。 / Source-cited learning and development resource with a plain-English guide, Obsidian knowledge base, assistant skill, and portability guidance; reviewed against a pinned upstream DSH commit.
 - [dsh-smooth-stream](https://github.com/Laplace-bit/dsh-smooth-stream) - 为 DeepSeek Harness Web UI 提供流畅流式渲染和丝滑滚动；已使用 DSH 0.1.0-rc.6 测试。 / Fluid streaming rendering and smooth scrolling for the DeepSeek Harness Web UI; tested with DSH 0.1.0-rc.6.
 - [dsh-sidecar-conversation](https://github.com/gosomea/dsh-sidecar-conversation) - 在 DSH Web 原生右侧栏展开侧问：从回合 Fork 或仅带选文新建，追问消息不写回主会话，点击引用可定位原文。复用原生输入框与会话日志；0.2.8 已在未修改的 DSH 0.2.1-rc.3 上测试。
+- [dsh-try-first](https://github.com/Darvinini-Xray/dsh-try-first) - 在输入框比较选段的两个可编辑版本，可逐处勾选并应用文字替换。已实测 DSH 0.4.0-rc.1、0.4.0-rc.2 和 0.4.1-alpha.1。
 - [dsh-ui-hub](https://github.com/Han-1413141/dsh-ui-hub) - 搜索、显示、隐藏、移动、缩放和排布 DSH Desktop 与 Web 中的插件控件，支持布局备份、恢复与撤销。 适配 DSH 0.2.0-rc.2。
 - [dsh-visual-edit](https://github.com/Han-1413141/dsh-visual-edit) - 在 DSH 预览中点选元素、画箭头或框选区域，将修改意见加入对话，并查看更新前后的截图对比。 适配 DSH 0.2.0-rc.2。
 - [dsh-wsl-native](https://github.com/Han-1413141/dsh-wsl-native) - 在同一个 Windows 窗口中使用 Windows 与原生 Linux DSH 会话，支持 WSL 环境切换和双向系统操作。 适配 DSH 0.2.0-rc.2。

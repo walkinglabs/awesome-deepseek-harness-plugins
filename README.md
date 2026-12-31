@@ -461,6 +461,7 @@ flowchart LR
 - [dsh-reasoning-effort](https://github.com/HanaAyane/dsh-reasoning-effort) - Codex-style session model and reasoning-effort selector that follows adapter-advertised levels, with read-only guidance for custom-provider declarations.
 - [dsh-passwords](https://github.com/slywalker2006/dsh-passwords) - Login gateway for remote, multi-user DSH Web access, with HTTPS, quotas, sandbox restrictions, and audit logs.
 - [dsh-sidecar-conversation](https://github.com/gosomea/dsh-sidecar-conversation) - Side conversations in the native DSH Web sidebar: fork a turn or start with selected references, keep follow-up messages separate from the main session, and navigate citations back to their source. Uses native composer and session logs; version 0.2.8 tested with unmodified DSH 0.2.1-rc.3.
+- [dsh-try-first](https://github.com/Darvinini-Xray/dsh-try-first) - Compares two editable versions of a selected passage and applies checked text replacements in the composer. Tested with DSH 0.4.0-rc.1, 0.4.0-rc.2 and 0.4.1-alpha.1.
 - [dsh-ui-hub](https://github.com/Han-1413141/dsh-ui-hub) - Search, show, hide, move, resize and arrange plugin controls in DSH Desktop and Web, with layout backup, restore and undo. Compatible with DSH 0.2.0-rc.2.
 - [dsh-ux-simple](https://github.com/KhalilYamber/dsh-prism) - A two-mode Web UI that provides plain-language tool-call cards while preserving the native view.
 - [dsh-any-background](https://github.com/Tkingxiao/dsh-any-background) - Local-browser theme color, wallpaper, opacity, and blur customization for DSH Web.
