@@ -453,6 +453,7 @@ flowchart LR
 ## Interfaces & Web UI
 
 - [dsh-full-view](https://github.com/hankswang123/dsh-full-view) - Adds a Full View button to DSH Web assistant replies and opens the rendered turn content in a reading overlay; the client bundle uses conversation action and shell overlay slots.
+- [dsh-intent-interpreter](https://github.com/zexuanl070-del/dsh-intent-interpreter) - Prompt optimizer in the DSH composer (five modes, streamed, undoable, never auto-sent) plus a structured advisory intent brief after each user message; compatible with DSH 0.4.0-rc.1 / rc.2 (verified in an isolated harness).
 - [dsh-interactive-steps](https://github.com/sean050429/dsh-interactive-steps) - Adds an `interactive_steps` tool and a clickable, in-conversation stepper card for sequential plans, procedures, migrations, and troubleshooting. Interactions stay in the browser; the tool returns the supplied walkthrough without file or network access.
 - [dsh-projectless](https://github.com/wqzhellohhwy/dsh-projectless) - Draft-safe blank sessions without a workspace, with date-based temporary directories and a recency-ordered sidebar. Its authenticated host endpoints provision and remove only validated projectless directories; optional diagnostics stay in a local temporary JSONL file.
 - [dsh-mobile](https://github.com/saya-ch/dsh-mobile) - Paired HTTPS access to the native DSH Web profile from Android or mobile browsers, with a dedicated mobile layout, separate LAN and optional Funnel/cpolar routes, and compatibility verified against DSH 0.1.1-rc.2.
